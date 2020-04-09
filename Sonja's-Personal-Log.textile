@@ -11,6 +11,7 @@ Each one has a specific task which should take care of.
 •Coordinate all team members. 
 •Also work for the front end and back end. 
 •Analyze the report for each member, how the assigned tasks are going. 
+
 bq. 
 WEEK 2(17.03.2020) 
 
