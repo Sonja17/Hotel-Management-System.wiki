@@ -1,4 +1,4 @@
-Rinika
+
 week 1   
 As we gathered as a group and gave many ideas i proposed mine as well.At the end all approved that hotel management system  was a good one. I will be the researcher and  i have started to gather the information we need.I talked to the owner of  hotel and he showed me the main problem.Of course i will take from him the info we will need the coming days. I have to  write proposals and deliver my presentations when required.Also interpret research specifications and develop a work plan  that will fit the  requirements.These for the moment and more things that will have place the coming weeks.  
 Week 2  
