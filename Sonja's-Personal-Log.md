@@ -1,4 +1,4 @@
-WEEK 3 (10.3.2020)
+WEEK 3 (10.3.2020) 
 •	On the third week we decided to focus more on the system software that the group has to develop and how to solve the problem that this project faces.
 •	We decided to use css/ html/javascript for the front end and php for the backend
 •	Open a log in page for Owner, Manager, Economist, Client
@@ -9,7 +9,7 @@ WEEK 3 (10.3.2020)
 •	Also work for the front end and back end. 
 •	Analyze the report for each member, how the assigned tasks are going. 
 
-WEEK 2(17.03.2020)
+WEEK 2(17.03.2020) 
 •	This week we discussed that each member should open a personal log in Wiki where everyone shares their work, assignments and tasks.
 •	We talked about the project designing; to choose a system software which best fits our project theme.
 •	Discussion about the structure of the project such as front end and back end.
@@ -18,7 +18,7 @@ WEEK 2(17.03.2020)
 •	I created a personal Wiki for each member.
 
 
-Week 1(10.3.2020)
+Week 1(10.3.2020) 
 •	On the first week we created our group and decided to talk about the project.
 •	Decided the name of the group which is Codlege.
 •	Everyone suggested their own ideas. I suggested Automated attendance system that consists of a web system for entire organization to record attendance.
