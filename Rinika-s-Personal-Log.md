@@ -1,12 +1,12 @@
 
 **Week 3 Date of Meeting:  27.03.2020**
 
-⦁	This time we dicused about the system that we would develop,the structure the main points of the project,discussion about user requirement details.
-⦁	Each member should update their work on their personal Wikis so did I.
-⦁	I gave te idea of using  php, that will be a good one because is te last thing we did and it is more fresh for us.
-⦁	We decided  to use css,html,javascript.
-⦁	I will make a summary and see if all things aregood according to the project
-⦁	I will work with php for the backend of our projekt of course with little help from other members.
+* This time we dicused about the system that we would develop,the structure the main points of the project,discussion about user requirement details.
+* Each member should update their work on their personal Wikis so did I.
+* I gave te idea of using  php, that will be a good one because is te last thing we did and it is more fresh for us.
+* We decided  to use css,html,javascript.
+* I will make a summary and see if all things aregood according to the project
+* I will work with php for the backend of our projekt of course with little help from other members.
 
 
 
