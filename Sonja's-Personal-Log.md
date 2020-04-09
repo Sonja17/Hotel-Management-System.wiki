@@ -1,3 +1,5 @@
+
+***
 WEEK 3 (10.3.2020) 
 
   •	On the third week we decided to focus more on the system software that the group has to develop and how to solve the problem that this project faces. 
