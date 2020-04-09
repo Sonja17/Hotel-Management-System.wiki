@@ -1,6 +1,6 @@
 
 ***
-WEEK 3 (10.3.2020) 
+WEEK 3 (25.3.2020) 
 
   •	On the third week we decided to focus more on the system software that the group has to develop and how to solve the problem that this project faces. 
 •We decided to use css/ html/javascript for the front end and php for the backend
@@ -22,7 +22,7 @@ WEEK 2(17.03.2020)
 •	I created a personal Wiki for each member.
 
 
-Week 1(10.3.2020) 
+WEEK 1(10.3.2020) 
 
 •	On the first week we created our group and decided to talk about the project.
 •	Decided the name of the group which is Codlege.
