@@ -1,10 +1,8 @@
 WEEK 3 (10.3.2020) 
 
-  •	On the third week we decided to focus more on the system software that the group has to develop and how to solve the problem that this project faces. 
+ ##  •	On the third week we decided to focus more on the system software that the group has to develop and how to solve the problem that this project faces. 
 •We decided to use css/ html/javascript for the front end and php for the backend
-
 •Open a log in page for Owner, Manager, Economist, Client
-
 •We separated the tasks for each one and should be finished until next meeting.
 Each one has a specific task which should take care of.
 •I should analyze specific ideas about the project.
