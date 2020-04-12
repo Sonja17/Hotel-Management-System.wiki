@@ -12,4 +12,4 @@
 * Be able to create a functional system software.
  * Interact with one another as a whole team.
 *  Be able to find the best solution addressing to its problem. 
-* •Build knowledge in software engineering class. • Be capable to understand and create a similar project in the future. 
+* Build knowledge in software engineering class. • Be capable to understand and create a similar project in the future. 
