@@ -6,7 +6,11 @@ WEEK 4  (09.04.2020)
 •	We decided to divide different sketches among each member of the group.
 •	We decided to create Admin,  Receptionist, Manager, Cleaner, Guest, Inventory, Log in sketches
 •	Me and Rinika were responsible to create the admin pages.
-•	 Admin pages – A e responsible for all the other pages, booked rooms, inventory, employees, cleaner.
+•	 Admin pages – Are responsible for all the other pages, booked rooms, inventory, employees, cleaner.
+•	I did the Log in page too.
+•	I separated each sketch for each team member of the group.
+•	Ibrahim was responsible for guest, cleaner sketch.
+•	Erjon and Renato were responsible for receptionist pages.
 •	At the end everyone will start working on the Requirement Document.
 
 bq. 
