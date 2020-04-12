@@ -1,5 +1,6 @@
 bq. 
 WEEK 4  (09.04.2020)
+
 •	On the fourth week we discussed about which design fits better for the hotel management system
 •	We also talked about front end and back end
 •	We decided to divide different sketches among each member of the group.
