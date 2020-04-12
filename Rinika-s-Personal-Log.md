@@ -1,4 +1,4 @@
-**Week 4 Date of Meeting:
+**Week 4 Date of Meeting: 9.04.2020
 
 * We had a discussion this time about which design fits better for the hotel management system.I shared my opinion about different sketches and how the software should look like.I
 *I watched some tutorials about java programming.And then we divided our responsabilities for this week.
