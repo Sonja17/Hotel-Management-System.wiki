@@ -1,0 +1,27 @@
+Week 1
+ The first week we created a group and decided the name of the group which was
+Codelege.
+ Then we discussed about some project ideas.
+ I suggested mobile banking project which is a project that provides various banking
+functionality to a user with ease on his mobile phone.
+ After several discussions we decided to work on the hotel management system.
+ Our mission is to finalize a software project with a system that has the purpose to find
+the problem and to give a solution.
+ I was tasked the role of repo Master - helping everyone setup their Github. at the end we
+concluded some objectives for our project.
+
+
+Week 2
+ The second week we discussed of creating personal logs in wiki for each group member t
+ We talked about the problem that the hotel faces.
+ We also had a talk about the structure of the project.
+ We tried to find the right platform to use for implementing the software system.
+ Then we made some decisions as getting customer feedback about the hotel.
+
+
+Week 3 
+ On the third week we discussed about which system to develop.
+ We decided to use html, java, css, php for the front end and back end.
+ We decided to open a log in page for Owner, client, economist, recepsionist
+ I was assigned a task to look for more information about the hotel, try to find the best
+system and analyze carefully a special system.
