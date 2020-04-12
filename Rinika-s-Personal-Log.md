@@ -3,8 +3,13 @@
 * We had a discussion this time about which design fits better for the hotel management system.I shared my opinion about different sketches and how the software should look like.I
 *I watched some tutorials about java programming.And then we divided our responsabilities for this week.
 * I will write sketches for the manager, his duties and performance.
-* I thought to create 2 sketches where in one to write employee work schedule.
 * Also together with Sonja will do the scetches of admin pages.
+* Admin page include the overall board,employees,rooms,statistics,inventory and more button.
+* I worked at creating scetches about employees where there was included **add employee** buton with all data necessary for each employee,an other one is employee data where we can search an specific employee and see his or her data, an edit button where we can edit some changes if case of hapening.
+* An other page was the overall board where are included the orders, new booking,the rate ,notice me button,special custormers ,customer comments where anyone can write for her or his experience and the total revenue.
+* About the rooms there is a kind of calendar in order to be better understandable,the day of rezervation and day of leaving,also a cleaning time button which rooms will be cleaned after leaving or when required from customer to be cleaned.Exist a requirement button where someone is asking for something specific.And the calendar wich involves number of rooms, the one wich are reserved and the one cleaned.
+* Statistics include the rooms and price for each,nationalities of customers,the rate of their satisfaction in the hotel,the best employee performance.
+* And the more button where there are the kind of rooms double etc,the total reservations made at the end of day and the employees button where there someone may have some health issues and want some day off or any other reason or concern employees have.
 
 
 
@@ -41,3 +46,5 @@ Date of Meeting:  10.03.2020**
 * These for the moment and more things that will have place the comming weeks.
 
 
+
+***
