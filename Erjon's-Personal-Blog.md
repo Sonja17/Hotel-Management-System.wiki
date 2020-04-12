@@ -1,7 +1,6 @@
 Week 1
- The first week we created a group and decided the name of the group which was
-Codelege.
- Then we discussed about some project ideas.
+1.  The first week we created a group and decided the name of the group which was
+Codelege. Then we discussed about some project ideas.
  I suggested mobile banking project which is a project that provides various banking
 functionality to a user with ease on his mobile phone.
  After several discussions we decided to work on the hotel management system.
