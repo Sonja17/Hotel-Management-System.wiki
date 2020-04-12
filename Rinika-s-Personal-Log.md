@@ -1,3 +1,12 @@
+**Week 4 Date of Meeting:
+
+* We had a discussion this time about which design fits better for the hotel management system.I shared my opinion about different sketches and how the software should look like.I
+*I watched some tutorials about java programming.And then we divided our responsabilities for this week.
+* I will write sketches for the manager, his duties and performance.
+* I thought to create 2 sketches where in one to write employee work schedule.
+* Also together with Sonja will do the scetches of admin pages.
+
+
 
 **Week 3 Date of Meeting:  27.03.2020**
 
