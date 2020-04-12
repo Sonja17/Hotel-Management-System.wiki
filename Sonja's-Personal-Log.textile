@@ -1,4 +1,14 @@
 bq. 
+WEEK 4  (09.04.2020)
+•	On the fourth week we discussed about which design fits better for the hotel management system
+•	We also talked about front end and back end
+•	We decided to divide different sketches among each member of the group.
+•	We decided to create Admin,  Receptionist, Manager, Cleaner, Guest, Inventory, Log in sketches
+•	Me and Rinika were responsible to create the admin pages.
+•	 Admin pages – A e responsible for all the other pages, booked rooms, inventory, employees, cleaner.
+•	At the end everyone will start working on the Requirement Document.
+
+bq. 
 WEEK 3 (25.3.2020) 
 
   •	On the third week we decided to focus more on the system software that the group has to develop and how to solve the problem that this project faces. 
