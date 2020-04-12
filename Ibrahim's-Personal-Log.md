@@ -1,6 +1,6 @@
 
 week 2
-⦁ This time we discussed about the progress of the first meeting.
+*  This time we discussed about the progress of the first meeting.
 *  Our personal blog was created. I said that I will behave as if I am the client so I suggest an understandable and not confusing system.
 *  As the hotel is in another country I mostly read the comments of clients some were good some bad. 
 * I recommended the hotel to some people I know close to that country and they told me that the main issue is that they weren’t able to book online.
