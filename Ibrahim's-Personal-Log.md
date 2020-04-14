@@ -1,4 +1,5 @@
  Week 3
+
 •	On the third week we had a meeting call, where we discussed about the project, and separated the tasks for each 
         one.
 
@@ -12,6 +13,7 @@
 •	To eliminate these problems, a very good software is needed.
 
 •	Uploading to wiki my part.
+
 
 
 week 2
