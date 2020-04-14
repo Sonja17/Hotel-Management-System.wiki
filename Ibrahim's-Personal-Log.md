@@ -1,3 +1,13 @@
+ Week 3
+•	On the third week we had a meeting call, where we discussed about the project, and separated the tasks for each 
+        one.
+•	We decided to use javascript, css, html and also php.
+•	I had to talk about the client, how to coordinate with, and what are the most common problems faced by hotel’s 
+        client. 
+•	The problems in online booking such as; Mishandled Reservations and Double Bookings (and How to Fix Them)
+•	To eliminate these problems, a very good software is needed.
+•	Uploading to wiki my part.
+
 
 week 2
 *  This time we discussed about the progress of the first meeting.
