@@ -6,9 +6,9 @@
 *    Cleaner page include the overall board, rooms to be cleaned, room no, status  inventory and coments, also the setting 
       button which includes edit username, edit details and change password.
 
-*    Guest page incule overall board including signing, or singup for fresh users. After you signin it shows the overall 
-     board, client name, room type, payement method and price. Also the check-in button, check-out button and free rooms 
-     button.
+*    Guest page incule overall board including signing, or singup for fresh users which also includes name, surname, 
+     password and repeat password. After you signin it shows the overall board, client name, room type, payement method 
+      and price. Also the check-in button, check-out button and free rooms button.
 
 *    After i finished my sketches i upload them in sketches button.
 
