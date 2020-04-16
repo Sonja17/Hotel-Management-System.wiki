@@ -1,3 +1,9 @@
+Week 3
+* This week’s discussion was about the software system 
+* We attended the meeting via video call
+* We decides to use css, html and javascript
+* All the members wrote their progress at wiki
+
 Week 2
 * On the second week we grouped again together to talk about the progress of each member also the owner opened a a github page
 * All of the members could open their personal logs to write their ideas and their prospectives about the project
