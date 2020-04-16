@@ -1,5 +1,5 @@
  Week  4
-*    During this week we finished the requirement specification document. Work was devided between team members.
+*    During this week we finished the sketches document. Work was devided between team members.
 
 *    My work for this week was to do sketches the cleaner page and guest page.
 
@@ -10,7 +10,7 @@
      password and repeat password. After you signin it shows the overall board, client name, room type, payement method 
       and price. Also the check-in button, check-out button and free rooms button.
 
-*    After i finished my sketches i upload them in sketches button.
+*    After i finished my sketches i upload them in sketches button and do my part in wiki.
 
 
 
