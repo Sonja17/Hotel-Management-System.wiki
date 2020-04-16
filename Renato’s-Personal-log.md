@@ -1,3 +1,9 @@
+Week 4
+* This week we talked about which design fits better for the hotel management system 
+* Everyone shared their ideas that how the software should look like
+* We decides to create Admin, Receptionist, Manager, Cleaner and log in sketches
+* I am doing the receptionist sketches.
+
 Week 3
 * This week’s discussion was about the software system 
 * We attended the meeting via video call
