@@ -1,3 +1,18 @@
+
+
+
+**Week 6 Date of Meeting:21.04.2020 
+* This time we talked about finishing Requirement Specification.We saw each other work and discussed on what we’re working on and improvements we can make. Each one gave valid options and we were able to make some successful decisions. 
+* I together with Sonja will be working on Requirement Specification part 4 which is User/scenarios, and complete the assigned tasks. 
+
+
+**Week 5 Date of Meeting: 9.04.2020 
+
+* Sothis week we discussed a bit more about the sketches that we had done  and finalizing them. We tried to find what would fit best along with sketches, and create an idea of how the system  software will look.We create a document named Requirement specification, where  would be a resolution of the project such as project overview, product  description, requirements.
+* We made some decisions :to start requirement  specification 1 and  to start to create an idea of the system software, and trying to develop that  area. 
+* My job for this week is to  take care of requirements and its specifications. 
+* Together with Sonja  will do the Requirements Speicification .
+
 **Week 4 Date of Meeting: 9.04.2020
 
 * We had a discussion this time about which design fits better for the hotel management system.I shared my opinion about different sketches and how the software should look like.I
