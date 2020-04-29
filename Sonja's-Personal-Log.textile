@@ -1,4 +1,12 @@
 bq. 
+WEEK 5  (15.04.2020)
+•	This week we discussed a bit more about the sketches that we had done and finalizing them
+•	We had to create a document named Requirement specification, where would be a resolution of the project such as project overview, product description, requirements.
+•	The decisions that were made were to start with Requirement specification part 1.
+•	Each member is responsible for their own task.
+
+
+bq. 
 WEEK 4  (09.04.2020)
 
 •	On the fourth week we discussed about which design fits better for the hotel management system
