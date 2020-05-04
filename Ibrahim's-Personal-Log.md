@@ -1,3 +1,5 @@
+ Week  5
+*    Tis week i finished the sketche of the receptionist and upload it in scetches. We discused about
  Week  4
 *    During this week we finished the sketches document. Work was devided between team members.
 
