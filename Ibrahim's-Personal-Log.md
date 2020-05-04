@@ -1,5 +1,15 @@
  Week  5
-*    Tis week i finished the sketche of the receptionist and upload it in scetches. We discused about
+
+*    This week i finished the sketche of the receptionist and upload it in scetches.
+
+*    Finalizing the sketches.
+
+*    Also we discussed about a document we had to create, named Requirement Specification
+
+*    Made decision to Rquirement Specification 1.
+
+
+
  Week  4
 *    During this week we finished the sketches document. Work was devided between team members.
 
