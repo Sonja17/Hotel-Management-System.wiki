@@ -1,7 +1,8 @@
 Week  6
-     On this week we discussed about Requirement Specification.
 
-     We gave some options on improvements we can make, and conclude with some useful decisions.
+*    On this week we discussed about Requirement Specification.
+
+*    We gave some options on improvements we can make, and conclude with some useful decisions.
 
 
 
