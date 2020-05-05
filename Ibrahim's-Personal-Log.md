@@ -1,25 +1,32 @@
- Week  5
+Week  6
+     On this week we discussed about Requirement Specification.
 
-*    This week i finished the sketche of the receptionist and upload it in scetches.
+     We gave some options on improvements we can make, and conclude with some useful decisions.
+
+
+
+Week  5
+
+*    This week i finished the sketches of the receptionist and upload it in sketches.
 
 *    Finalizing the sketches.
 
 *    Also we discussed about a document we had to create, named Requirement Specification
 
-*    Made decision to Rquirement Specification 1.
+*    Made decision to Requirement Specification 1.
 
 
 
  Week  4
-*    During this week we finished the sketches document. Work was devided between team members.
+*    During this week we finished the sketches document. Work was divided between team members.
 
 *    My work for this week was to do sketches the cleaner page and guest page.
 
-*    Cleaner page include the overall board, rooms to be cleaned, room no, status  inventory and coments, also the setting 
+*    Cleaner page include the overall board, rooms to be cleaned, room no, status  inventory and comments, also the setting 
       button which includes edit username, edit details and change password.
 
-*    Guest page incule overall board including signing, or singup for fresh users which also includes name, surname, 
-     password and repeat password. After you signin it shows the overall board, client name, room type, payement method 
+*    Guest page include overall board including signing, or sing up for fresh users which also includes name, surname, 
+     password and repeat password. After you sign in it shows the overall board, client name, room type, payment method 
       and price. Also the check-in button, check-out button and free rooms button.
 
 *    After i finished my sketches i upload them in sketches button and do my part in wiki.
