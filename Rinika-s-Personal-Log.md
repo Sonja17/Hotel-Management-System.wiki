@@ -1,4 +1,10 @@
+**Week 7 Date of Meeting: 02.05.2020
 
+* This week we had to take care of diagrams such as Use Case Diagram and Activity Diagram.
+* We discussed on start working on the codes in order for everything to be right on time and as best as it could be.
+* Each one gave valid options and we were able to make some successful decisionsThis time .
+* Me and Sonja will work in diagrams .
+* We will do the use case and activity diagrams.
 
 
 **Week 6 Date of Meeting:21.04.2020 
