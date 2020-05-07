@@ -2,8 +2,7 @@ bq.
 WEEK 7  (7.05.2020)
 
 •	This week we had to take care of diagrams such as Use Case Diagram and Activity Diagram. 
-•	We discussed on start working on the codes in order for everything to be right on time and as best as it could 
-be.
+•	We discussed on start working on the codes in order for everything to be right on time and as best as it could be.
 •	We Decided to start working with the diagrams and separating the work.
 •	Each one had to Work on specific diagrams.
 •	Everyone will submit the work that has been done on Github
