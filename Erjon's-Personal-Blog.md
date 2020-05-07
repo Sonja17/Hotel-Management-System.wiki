@@ -1,6 +1,13 @@
+Week 7
+* This week we worked on Use case diagram and Activity Diagram.
+* We interacted with each other so we could grow our group performance.
+* We finished the work on the diagrams on time.
+* I updated my wiki.
+
 Week 6
 * During this week we finished Requirement Specification.
 * We worked together and all of us gave their own suggestions leading to some successful decisions.
+
 
 Week 5
 * Finished and uploaded the sketch I was responsible for.
