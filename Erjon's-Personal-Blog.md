@@ -1,4 +1,17 @@
+Week 6
+* During this week we finished Requirement Specification.
+* We worked together and all of us gave their own suggestions leading to some successful decisions.
+
+Week 5
+* Finished and uploaded the sketch I was responsible for.
+* We took the decision to start with Requirement Specification part 1.
+
+
 Week 4
+* On the fourth week we discussed about which design we would choose for the hotel management system.
+* I was assigned to make sketches for the receptionist page.
+* This page includes the dashboard, the new booking section, check-in and check-out, payment methods, the admin and settings and the tasks/to do list.
+
 
 Week 3 
 *  On the third week we discussed about which system to develop.
