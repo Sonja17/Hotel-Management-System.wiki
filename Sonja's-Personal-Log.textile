@@ -7,6 +7,7 @@ be.
 •	We Decided to start working with the diagrams and separating the work.
 •	Each one had to Work on specific diagrams.
 •	Everyone will submit the work that has been done on Github
+
 bq. 
 WEEK 6  (21.04.2020)
 
