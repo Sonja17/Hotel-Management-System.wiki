@@ -1,6 +1,8 @@
 Week  7
 
-* This week we have to work on diagrams
+* This week we have to work on diagrams, such as Use Case Diagram and Activiti Diagram.
+* We discussed and separate each one work
+* I worked with collaborative diagram and submit my work in GitHub
 
 
 
