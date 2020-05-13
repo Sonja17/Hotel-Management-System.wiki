@@ -1,3 +1,10 @@
+bq.
+WEEK 8  (14.05.2020)
+•	This week we had to take care of diagrams such as Activity Diagram, Collaboration Diagram, Sequence Diagram and State Diagram. 
+•	We discussed on some changes we needed to do on the previous cases that we had last week.
+•	Decided to start working with the diagrams and separating the work.
+•	Me and Rinika had to take care of Activity Diagram, Sequence Diagram and State Diagram.
+
 bq. 
 WEEK 7  (7.05.2020)
 
