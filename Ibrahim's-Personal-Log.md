@@ -1,3 +1,9 @@
+Week  7
+
+* This week we have to work on diagrams
+
+
+
 Week  6
 
 *    On this week we discussed about Requirement Specification.
