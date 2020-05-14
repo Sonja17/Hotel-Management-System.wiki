@@ -1,3 +1,12 @@
+
+**Week 8 Date of Meeting: 10.05.2020
+
+* We decided to start working with the diagrams and separating the work. Adding new diagrams and separating work to each member.
+* Improve diagrams for a better and clear view in the future of the project.
+* I made some updates to preious diagrams and this time 
+* i and sonja made  Sequence Diagrams and State Diagrams
+
+
 **Week 7 Date of Meeting: 02.05.2020
 
 * This week we had to take care of diagrams such as Use Case Diagram and Activity Diagram.
