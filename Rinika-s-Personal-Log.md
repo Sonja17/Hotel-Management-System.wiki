@@ -1,6 +1,6 @@
-**Week 9 Date of Meeting:
-
-* This time i worked on DFD and create Data Flow Diagram A and Data Flow Diagram B.
+**Week 9 Date of Meeting:15.05.2020
+* This week we decided to start working with the diagrams and separating the work,and to finish work on time and work with the diagrams.
+* I worked on DFD and create Data Flow Diagrams.
 * I updated my wiki.
 
 
