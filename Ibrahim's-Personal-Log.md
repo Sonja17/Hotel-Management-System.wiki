@@ -1,3 +1,14 @@
+Week  9
+* We separate the task for this week
+* I worked with ER Diagram
+* Submitted in GitHub 
+* My wiki for this week
+
+week  8
+* This week i finished my part on collaborative diagrams
+* Submitted it in GitHub
+
+
 Week  7
 
 * This week we have to work on diagrams, such as Use Case Diagram and Activiti Diagram.
