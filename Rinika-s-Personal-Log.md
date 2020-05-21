@@ -1,7 +1,7 @@
-**Week 8 Date of Meeting:
-This time i worked on DFD and create 
+**Week 9 Date of Meeting:
 
-
+* This time i worked on DFD and create Data Flow Diagram A and Data Flow Diagram B.
+* I updated my wiki.
 
 
 **Week 8 Date of Meeting: 10.05.2020
